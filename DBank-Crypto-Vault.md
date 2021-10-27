@@ -10,8 +10,11 @@ The total absence of private keys prevents any type of online or offline hacking
 Above Military-grade crypto custody platform that enables for not only financial institutions 
 but also start-up to offer impenetrable digital assets custody services.  
 
-​
 
+* https://ja.digitalbank.capital/digitalbank-crypto-vault                    * 
+* https://ko.digitalbank.capital/digitalbank-crypto-vault        
+* https://zh.digitalbank.capital/digitalbank-crypto-vault          * 
+* https://www.digitalbank.capital/digitalbank-crypto-vault
 
 
 
