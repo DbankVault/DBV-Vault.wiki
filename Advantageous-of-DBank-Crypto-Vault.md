@@ -18,3 +18,8 @@
 > * There is no complicated download, and the deposit and withdrawal process is not difficult.
 
 > * Even if your mobile phone or device drive is damaged or lost, your virtual assets are safe
+
+https://ja.digitalbank.capital/digitalbank-crypto-vault
+https://ko.digitalbank.capital/digitalbank-crypto-vault
+https://zh.digitalbank.capital/digitalbank-crypto-vault
+https://www.digitalbank.capital/digitalbank-crypto-vault                                                             
